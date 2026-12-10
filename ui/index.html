@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StickyBoard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="board">
+    <header class="topbar">
+      <label class="lang-control" for="langSelect">
+        <span id="langLabel" class="lang-label">Dil</span>
+        <select id="langSelect" class="lang-select" aria-label="Dil Seçimi">
+          <option value="tr">TR</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
+      </label>
+      <button type="button" class="btn btn-primary" id="addNoteBtn">+ Yeni Not Ekle</button>
+      <button type="button" class="btn btn-accent" id="addImageBtn">+ Resim Ekle</button>
+      <button type="button" class="btn btn-danger" id="clearAllBtn">Tümünü Temizle</button>
+      <input type="file" id="imageFileInput" accept="image/*" hidden />
+    </header>
+    <main id="notesContainer" aria-label="Yapışkan Not ve Görsel Panosu"></main>
+
+    <div class="modal-backdrop" id="confirmModal" hidden>
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+        <h2 class="modal-title" id="confirmTitle">Panoyu Temizle</h2>
+        <p class="modal-desc" id="confirmDesc">Tüm notlar ve eklenen resimler kalıcı olarak silinecek. Devam etmek istiyor musun?</p>
+        <div class="modal-actions">
+          <button type="button" class="btn" id="cancelClearBtn">Vazgeç</button>
+          <button type="button" class="btn btn-danger-solid" id="confirmClearBtn">Evet, Tümünü Sil</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
