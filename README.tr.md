@@ -11,6 +11,13 @@
 - **Kalıcı Pano Verisi:** Notlar, görseller, kart konumları ve boyutları `preload.js` üzerinden `window.stickyBoard` köprüsü aracılığıyla yerel depolamada saklanır.
 - **Onaylı Temizleme:** Panodaki tüm not ve görselleri silmeden önce açılan onay penceresi (`ESC` veya `Vazgeç` ile iptal edilebilir).
 
+# Kurulum ve Windows SmartScreen Uyarısı
+
+Bu uygulama bağımsız olarak dağıtıldığı ve ticari bir kod imzalama sertifikasıyla imzalanmadığı için ilk çalıştırmada **Windows SmartScreen** *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir. Kurulumu başlatmak için:
+
+1. Açılan uyarı penceresinde **Daha fazla bilgi** bağlantısına tıklayın.
+2. Alt kısımda beliren **Yine de çalıştır** butonuna basın.
+
 ## Proje Yapısı
 
 ```text
