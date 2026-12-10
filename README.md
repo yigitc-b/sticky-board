@@ -25,4 +25,5 @@ sticky-board/
 ├── preload.js          # Secure contextBridge API bridge (window.stickyBoard)
 ├── package.json        # Project identity, npm scripts, and electron-builder NSIS settings
 ├── .gitignore          # Files and directories excluded from Git
-└── README.md           # Project documentation
+├── README.md           # Project documentation
+└── README.tr.md        # Project documentation in Turkish
