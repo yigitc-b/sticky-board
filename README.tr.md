@@ -25,4 +25,5 @@ sticky-board/
 ├── preload.js          # Güvenli contextBridge API köprüsü (window.stickyBoard)
 ├── package.json        # Proje kimliği, npm komutları ve electron-builder NSIS ayarları
 ├── .gitignore          # Git'e dahil edilmeyecek klasör ve dosyalar
-└── README.md           # Proje dokümantasyonu
+├── README.md           # Proje dokümantasyonu
+└── README.tr.md        #Türkçe Proje dokümantasyonu
