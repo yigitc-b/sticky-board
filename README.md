@@ -11,6 +11,13 @@
 - **Persistent Board Data:** Notes, images, card positions, and sizes are stored in local storage through the `window.stickyBoard` bridge in `preload.js`.
 - **Confirmed Clear Action:** Displays a confirmation modal before deleting all notes and images on the board (can be canceled with `Esc` or the cancel button).
 
+# Installation & Windows SmartScreen Warning
+
+Because this application is distributed independently without a commercial code-signing certificate, **Windows SmartScreen** may display a *"Windows protected your PC"* prompt on first launch. To proceed with installation:
+
+1. Click **More info** on the SmartScreen prompt.
+2. Click **Run anyway** at the bottom.
+
 ## Project Structure
 
 ```text
